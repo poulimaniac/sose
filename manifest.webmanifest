@@ -1,0 +1,17 @@
+{
+ "name": "Σώσε έναν",
+ "short_name": "Σώσε έναν",
+ "lang": "el",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#cf2a12",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
